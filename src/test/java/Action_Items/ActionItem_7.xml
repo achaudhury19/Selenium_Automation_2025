@@ -1,0 +1,13 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="My_Regression_Suite">
+
+    <test name="Action_Items_7_Testing">
+        <classes>
+            <class name="Action_Items.ActionItem_7_CL_1"/>
+            <class name="Action_Items.ActionItem_7_CL_2"/>
+        </classes>
+    </test>
+
+</suite>
+
+
